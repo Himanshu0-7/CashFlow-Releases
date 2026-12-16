@@ -19,7 +19,7 @@
 | | Application | Version | Platform | Download |
 |:-:|---|:-:|---|---|
 | 📱 | **CashFlow Android** | `v1.0.0` | Android | [**CashFlow-v1.0.0.apk**](https://github.com/Himanshu0-7/CashFlow-Releases/releases/latest/download/CashFlow-v1.0.0.apk) |
-| 🖥️ | **CashFlow Windows Agent** | `1.0.0` | Windows | [**Get the Agent**](https://github.com/Himanshu0-7/CashFlow-Releases/releases) |
+| 🖥️ | **CashFlow Windows Agent** | `1.0.0` | Windows | [**Get the Agent**](https://github.com/Himanshu0-7/CashFlow-Releases/releases/download/agent-v1.0.0/CashFlow-Setup.exe) |
 
 ---
 
